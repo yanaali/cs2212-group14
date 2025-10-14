@@ -1,4 +1,4 @@
-# CS2212 Group 14 Project
+# Pet Adventure Project
 
 This repository contains the source code and documentation for the Group 14 project for COMPSCI 2212 (Winter 2025). It includes a student-developed application built as part of the course. Replace this summary with a concise description of what your application does.
 
