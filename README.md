@@ -1,54 +1,133 @@
-# Pet Adventure Project
+Virtual Pet Adventure
+Your Digital Companion
 
-This repository contains the source code and documentation for the Group 14 project for COMPSCI 2212 (Winter 2025). It includes a student-developed application built as part of the course. Replace this summary with a concise description of what your application does.
+CS2212 – Software Tools & Systems Programming
+Western University – Fall 2024
+Team 14
 
-## Features
+Project Overview
 
-- List the key features of your project here.
-- Use short bullet points to describe functionality.
-- Remove these placeholders and add real features.
+Virtual Pet Adventure is an interactive desktop simulation game where users care for a virtual pet by managing its health, sleep, hunger, and happiness.
+Inspired by classic Tamagotchi-style games, this project is built using Java Swing and follows object-oriented design principles.
+Players can feed, play, exercise, and visit the vet with their pet—all while managing time and limited resources to keep their companion happy and healthy.
 
-## Prerequisites
+Technologies Used
 
-- Operating system: Windows, macOS, or Linux.
-- Required tools such as compilers or interpreters (for example, Python 3.10 or Java 17).
-- Any other dependencies (libraries, frameworks) your project uses.
+Java 17 (or Java 21 if applicable)
 
-## Installation
+Java Swing (Graphical User Interface)
 
-1. Clone this repository:
+Maven (Build Automation)
 
-   ```bash
-   git clone https://github.com/yanaali/cs2212-group14.git
-   cd cs2212-group14
-   ```
+Git (Version Control)
 
-2. Install the dependencies. For example:
+How to Build and Run
+1. Building the Project
 
-   - For Python projects:
+Clone the repository:
 
-     ```bash
-     pip install -r requirements.txt
-     ```
+git clone https://github.com/YOUR-GROUP-URL/group14.git
 
-   - For Java projects, follow your build tool's setup instructions (e.g., Maven or Gradle).
 
-3. Build or run the project:
+Navigate to the project directory:
 
-   - Provide the commands or steps needed to start your application.
+cd group14
 
-## Usage
 
-Explain how to run and use the application. Include command-line instructions or steps for interacting with the user interface.
+Build the project using Maven:
 
-## Contributing
+mvn clean package
 
-Contributions are welcome! To contribute:
 
-1. Fork this repository.
-2. Create a new branch for your feature or fix.
-3. Commit your changes and open a pull request.
+This command compiles the code and packages it into an executable JAR file, located in the target/ directory (typically named group14-1.0-SNAPSHOT.jar).
 
-## License
+Note: Include this JAR file in your submission under a folder named built/.
 
-Include your project's license here. If you haven't chosen one yet, consider adding an open-source license that suits your needs.
+2. Running the Game
+
+Run the game using either the JAR file or Maven.
+
+Option A – Using the JAR file:
+
+java -jar built/group14-1.0-SNAPSHOT.jar
+
+
+Option B – Using Maven (exec:java):
+
+mvn exec:java -Dexec.mainClass="com.group14.virtualpet.Main"
+
+
+Ensure that your system has the required Java version (Java 17 or higher).
+
+Documentation
+Javadoc Output
+
+Generate the Javadoc by running:
+
+mvn javadoc:javadoc
+
+
+The generated HTML documentation will be located in the target/site/apidocs/ directory.
+Zip the contents of this directory (e.g., javadoc.zip) and include it in your submission under a folder named docs/.
+
+Testing Documentation
+
+Export the Testing Documentation from your team’s GitLab Wiki (Testing section → Export as PDF).
+Save it as TestingDocumentation.pdf and include it in your submission.
+
+Parental Controls
+
+Default Password: admin
+
+The parental control screen allows setting playtime limits and reviving pets.
+Follow the in-game instructions on the Parental Controls screen for more information.
+
+Pet Types
+Pet Type	Description	Difficulty
+RoboFriend	Forgiving and easy to care for	Easy
+MechaMate	Balanced stats and energy	Medium
+Tech Titan	Demands high attention and strategy	Hard
+
+Each pet has unique hunger rates, energy needs, and mood sensitivities.
+
+File Structure
+group14/
+│
+├── src/                     # Source code (Java packages)
+│   └── com/group14/...
+│
+├── target/                  # Maven build output (includes JAR and Javadoc)
+├── built/                   # Contains the executable JAR file
+├── docs/                    # Contains the zipped Javadoc output
+├── TestingDocumentation.pdf # Exported PDF from GitLab Wiki
+├── pom.xml                  # Maven build file
+├── README.md                # This README file
+└── .gitignore               # Git ignore rules
+
+Submission Package Includes
+
+Repository ZIP: Source code, resources, pom.xml, .gitignore, and README.md
+
+Built Executable: JAR file in the built/ folder
+
+Javadoc Output: Zipped Javadoc in the docs/ folder
+
+Testing Documentation: PDF from GitLab Wiki
+
+Additional Instructions: Build and run instructions (as above)
+
+Development Team
+
+Pragalvha Sharma
+
+Aaliyan Muhammad
+
+Athul Charanthara
+
+Krish Narula
+
+Manan Joshi
+
+Version
+
+v1.0.0 – Final Build for Submission
